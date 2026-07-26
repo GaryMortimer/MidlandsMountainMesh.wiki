@@ -3,7 +3,7 @@
 | Short Name | Admin | Location |
 | :--- | :--- | :--- |
 | MC01 | Shaun - Bruce | Hilton |
-| MC02 | Shaun - Bruce	| Griffins Hill |
+| MC02 | Shaun - Bruce	| Estcourt |
 		
 ### Client
 
