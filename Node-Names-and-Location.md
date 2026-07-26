@@ -25,9 +25,9 @@
 | HACR | Keegan Schulze |	
 | jsb1 | Johan Scheepers |	
 | jsm1 | Johan Scheepers |	
-| LAZ3 | Michael |		
+| LAZ3 | Michael |
+|5CAT | Shaun |		
 | wdbn | Gareth |
-|5CAT | Shaun |
 | G54_tracker | Gareth |
 | G54 mobile | Gareth |
 | O54_tracker | Ocean |
