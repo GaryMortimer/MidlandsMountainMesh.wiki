@@ -4,6 +4,8 @@
 | :--- | :--- | :--- |
 | MC01 | Shaun - Bruce | Hilton |
 | MC02 | Shaun - Bruce	| Estcourt |
+| NOTT | Gary Mortimer | Nottingham Road |
+| HIDC | Gary Mortimer | Hidcote |
 		
 ### Client
 
@@ -18,10 +20,8 @@
 | DJHO | Daniel van den Heever |
 | GMSE | Gary Mortimer |
 | VSLR | Gary Mortimer |	
-| NOTT | Gary Mortimer |
 | SENS | Gary Mortimer |
 | SOTA | Gary Mortimer |
-| HIDC | Gary Mortimer |
 | LOAN | Gary Mortimer |
 | jsb1 | Johan Scheepers |	
 | jsm1 | Johan Scheepers |
