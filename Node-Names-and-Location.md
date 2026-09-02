@@ -2,12 +2,16 @@
 
 | Short Name | Admin | Location |
 | :--- | :--- | :--- |
-| MC01 | Shaun - Bruce | Hilton |
-| MC02 | Shaun - Bruce	| Estcourt |
-| MC03 | Shaun - Stanley | Clarendon PMB |
-| MC04 | Shaun	| Mkondeni |
-| EN51 | Shaun | Sunnyside PMB |
-| EN54 | Shaun | Eston |
+
+| HACR | Keegan	| Ridge Oasis (N3) |
+| MC01 | Sean - Bruce | Hilton |
+| MC02 | Sean - Bruce	| Estcourt |
+| MC03 | Sean - Stanley | Clarendon PMB |
+| MC04 | Sean	| Mkondeni |
+| 5CAT | Sean	| Montebello |
+| EN51 | Sean | Sunnyside PMB |
+| EN54 | Sean | Eston |
+| EN58 | Byrne	| Mkondeni |
 | EN60 | Shaun | Gilboa |
 | BUTT | Gary Mortimer | Kamberg |
 | NOTT | Gary Mortimer | Nottingham Road |
@@ -15,6 +19,7 @@
 | BATT | Gary Mortimer | Willow Grange|
 | BUTT | Gary Mortimer | Kamberg |
 | kbdn | Gareth        | Kranskloof |
+| SEMT | Stanley        | Howick |
 
 
 
