@@ -1,4 +1,6 @@
-### Repeaters
+### ROUTERS
+
+![Midlands Mountain Mesh ROUTERS KZN](https://www.suasnews.com/wp-content/uploads/2026/09/Router-positions.jpg)
 
 | Short Name | Admin | Location |
 | :--- | :--- | :--- |
