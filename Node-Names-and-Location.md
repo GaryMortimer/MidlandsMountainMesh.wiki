@@ -17,7 +17,6 @@
 | BUTT | Gary Mortimer | Kamberg |
 | NOTT | Gary Mortimer | Nottingham Road |
 | HIDC | Gary Mortimer | Hidcote |
-
 | BATT | Gary Mortimer | Willow Grange|
 | BUTT | Gary Mortimer | Kamberg |
 | kbdn | Gareth        | Kranskloof |
