@@ -13,7 +13,7 @@
 | EN51 | Sean | Sunnyside PMB |
 | EN54 | Sean | Eston |
 | EN57 | Sean | Alverstone |
-| EN58 | Byrne	| Mkondeni |
+| EN58 | Sean	| Byrne |
 | EN60 | Shaun | Gilboa |
 | BUTT | Gary Mortimer | Kamberg |
 | NOTT | Gary Mortimer | Nottingham Road |
