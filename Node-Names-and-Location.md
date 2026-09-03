@@ -12,6 +12,7 @@
 | 5CAT | Sean	| Montebello |
 | EN51 | Sean | Sunnyside PMB |
 | EN54 | Sean | Eston |
+| EN54 | Sean | Alverstone |
 | EN58 | Byrne	| Mkondeni |
 | EN60 | Shaun | Gilboa |
 | BUTT | Gary Mortimer | Kamberg |
